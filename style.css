@@ -1,0 +1,131 @@
+/*Global styling*/
+body {
+    font-family: Arial, Helvetica,sans-serif;     /*Page font style*/
+    background-color: #f4f6f8;     /*Sets background color for the page*/
+    color: #333;     /*Sets text color for the page*/
+    margin: 0;     /*Removes default space around the page*/
+    padding: 0;     /*Removes default page inside the page*/
+}
+
+/*Header styling*/
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 5px;     /*Add spaces inside the header*/
+    text-align: center;     /*Align text to the center*/
+}
+
+/*Navigation bar styling*/
+nav {
+    background-color: #334155;
+    padding: 10px;
+}
+
+/*Navigation list styling*/
+nav ul {
+    list-style: none;     /*Removes default bullet points from the list*/
+    padding: 0;
+    margin: 0;
+    display: flex;     /*Arranges navigation items in a row */
+    flex-direction: row;
+    justify-content: center;     /*Center the menu items*/
+    align-items: center;     /* Vertically center navigation items */
+    gap: 20px;     /*Create space between menu items*/
+}
+
+/*Navigation links styling*/
+nav a {
+    color: white;
+    text-decoration: none;     /*Removes underline from the links*/
+    font-weight: bold;     /*Style the text link into bold*/
+}
+
+/*Main content styling*/
+main {
+    padding: 20px;
+}
+
+/*Section styling*/
+section {
+    background-color: #d4d4d4;
+    margin: 20px 10px;     /* Create vertical and horizontal spacing outside section */
+    padding: 20px;           
+    border: 2px solid #b4b4b4;     /*Create border for the section*/
+    border-radius: 35px;     /* Create rounded corners for section */
+}
+
+/*Heading styling*/
+h2 {
+    font-size: 30px;
+    border-bottom: 2px solid #0a0a0a;     /*Create a border bottom of the header*/
+    padding-bottom: 1px;     /*Create space below the text*/
+}
+
+/*Image Styling*/
+img {
+    width: 150px;     /*Width size of the image*/
+    padding: 0px;
+    margin-bottom: 1px;      /*Create a space below the image*/
+    border-radius: 10px;
+}
+
+/*Link Styling*/
+a {
+    text-decoration: none;
+    color: #737373;
+}
+
+article {
+    display:flex;              /* Image aur text ko row me lane ke liye */
+    gap: 15px;                  /* Image aur text ke beech space */
+    align-items: center;        /* Vertically center alignment */
+    flex-wrap: wrap;            /* Small screen pe next line allow */
+}
+
+.skill-list {
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+}
+
+.skill-list li {
+    background-color: #989898;
+    border: 2px solid #292929;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+#interests ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+#interests li {
+    background-color: #989898;
+    color: #0a0a0a;
+    border: 2px solid #292929;
+    padding: 12px;
+    border-radius: 15px;
+    flex: 1 1 250px;
+}
+
+/*Footer Styling*/
+footer {
+    display: flex;              /* Footer content ko flexible banata hai */
+    flex-direction: column;     /* Text ko vertical stack me rakhta hai */
+    align-items: center;        /* Horizontally center */
+    justify-content: center;    /* Vertically center */
+    
+    background-color: #dfdfdf;
+    color: rgb(73, 73, 73);
+    border: 2px solid #b4b4b4;
+    margin: 35px;
+    padding: 20px;
+    border-radius: 35px;
+    font-size: 12px;
+}
